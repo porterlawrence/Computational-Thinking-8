@@ -1,0 +1,6 @@
+name = input("whut is your name")
+print(f"hello {name}")
+name = input("whut do you like")
+print(f"cool i like {name} to")
+name = input("ok whuts 1+1")
+print(f" are you sure it's {name}")
